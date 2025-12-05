@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+
+
+@theme {
+    --font-secular-one: "Secular One", sans-serif;
+    --font-inter: "Inter", sans-serif;
+    --font-assistant: "Assistant", sans-serif;
+    --color-dull-orange: #EFB34A;
+    --color-primary-orange: #F8C830;
+    --color-secondary-orange: #EF9432;
+    --color-light-orange: #FEF9EB;
+    --color-light-orange2: #FBE4A2;
+    --color-light-gray: #DADADA;
+    --color-soft-white: #F8F8F9;
+}
+
+@layer components {
+    .container {
+        max-width: 1352px !important;
+        @apply px-5 mx-auto;
+    }
+
+    .container-xl {
+        max-width: 1472px !important;
+        @apply px-5 mx-auto;
+    }
+}
+
+@layer utilities {
+    .font-inter-normal {
+        @apply font-inter font-normal;
+    }
+
+    @keyframes fillBar {
+        from {
+            width: 0%;
+        }
+
+        to {
+            width: var(--bar-width);
+        }
+    }
+
+    .bar-animate::before {
+        animation: fillBar 1.4s ease forwards;
+    }
+
+    .accordion-trigger {
+        background-color: #F6CA45;
+    }
+     .accordion-trigger svg path{
+        fill: #EF9432;
+     }
+     
+}
